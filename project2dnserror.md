@@ -43,5 +43,41 @@ Browser displayed error:
 ### 3. Check Network Configuration
 Opened Command Prompt and ran:
 
-```bash
+
 ipconfig /all
+
+### 4. Test Connectivity
+Ran the following command:
+
+
+ping 8.8.8.8 or google.com
+- Confirmed internet connectivity at the network level
+- Indicated the issue was likely DNS related
+
+
+### 5. Browser Test
+- Opened Google Chrome
+- Attempted to access a website
+- Error confirmed: DNS_PROBE_FINISHED_NO_INTERNET
+
+
+  ### 6. Reset DNS and Network Stack
+  Executed the following commands:
+
+  ipconfig /flushdns
+  - Clears DNS Cache
+
+  ipconfig /release
+  ipconfig /renew
+  - Refreshes IP configuration
+
+  netsh winsock reset
+  - Resets network stack
+ 
+
+  ### 7. Restart Devices
+  - Restarted the user's PC
+  - Restarted the modem/router
+ 
+# Resolution
+After flushing the DNS cache, resetting the network stack, and restarting both the computer and the modem/router, the issue was resolved.
