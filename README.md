@@ -18,7 +18,7 @@
 ## 📂 Projects
 
 ### 🖥️ IT Help Desk Projects
-- [Cannot Access Websites – DNS Error](link)
+- [Cannot Access Websites – DNS Error](project2dnserror.md)
 - [Printer Not Printing](link)
 - [User Account Locked Out](link)
 
