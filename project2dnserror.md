@@ -61,7 +61,7 @@ ping 8.8.8.8 or google.com
 - Error confirmed: DNS_PROBE_FINISHED_NO_INTERNET
 
 
-  ### 6. Reset DNS and Network Stack
+### 6. Reset DNS and Network Stack
   Executed the following commands:
 
   ipconfig /flushdns
