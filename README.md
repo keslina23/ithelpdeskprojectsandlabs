@@ -20,7 +20,7 @@
 ### 🖥️ IT Help Desk Projects
 - [Cannot Access Websites – DNS Error](project2dnserror.md)
 - [IT Help Desk Ticketing Simulation Using Jira](project1ticketingsys.md)
-- [User Account Locked Out](link)
+
 
 ### 🌐 Networking Projects
 - DNS Troubleshooting Lab
