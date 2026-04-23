@@ -1,4 +1,4 @@
-# 🛠️ Job Ticket 2: Cannot Access Websites – DNS Error
+# 🛠️ Project 2: Cannot Access Websites – DNS Error
 
 ## 📌 Overview
 This project documents the troubleshooting and resolution of a DNS issue where a user was unable to access websites. The system appeared to be properly configured, but the DNS server was not responding.
