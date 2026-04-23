@@ -11,3 +11,8 @@ I replied to the user to say that their issue or ticket has been resolved by usi
 <img width="942" height="849" alt="jira training 2" src="https://github.com/user-attachments/assets/f45f2699-75a9-49d8-b824-f899b7f1a238" />
 
 ----
+
+# Completed the ticket
+After finally completed the ticket from start to finish, this is the screen that will be shown with the green box indicating that the ticket is done. 
+<img width="942" height="854" alt="jira training 3" src="https://github.com/user-attachments/assets/8369da07-7a5e-4680-a3db-01d431770cb3" />
+
