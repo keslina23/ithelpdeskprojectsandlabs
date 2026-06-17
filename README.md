@@ -1,8 +1,8 @@
 # 👋 Hi, I'm [Keslin]
 
 🎓 Computer Science Student  
-💻 Aspiring IT Support / Help Desk Technician  
-🔐 Future Cybersecurity Analyst  
+💻 Aspiring IT Support / Aspiring Help Desk Technician  
+🔐 Future Systems Administrator or Network Administrator
 
 ---
 
