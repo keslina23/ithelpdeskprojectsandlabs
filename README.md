@@ -1,6 +1,6 @@
 # 👋 Hi, I'm [Keslin]
 
-🎓 Computer Science Student  
+🎓 Computer Science Graduate  
 💻 Aspiring IT Support / Aspiring Help Desk Technician  
 🔐 Future Systems Administrator or Network Administrator
 
