@@ -9,7 +9,7 @@
 ## 🛠️ Skills
 - Active Directory
 - Windows Troubleshooting
-- Networking (DNS, DHCP, TCP/IP)
+- Basic Networking (DNS, DHCP, TCP/IP)
 - Remote Desktop Support
 - Python, HTML, CSS
 - Peripheral Troubleshooting
