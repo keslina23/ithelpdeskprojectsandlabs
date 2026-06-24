@@ -12,6 +12,7 @@
 - Networking (DNS, DHCP, TCP/IP)
 - Remote Desktop Support
 - Python, HTML, CSS
+- Peripheral Troubleshooting
 
 ---
 
@@ -20,6 +21,7 @@
 ### 🖥️ IT Help Desk Projects
 - [IT Help Desk Ticketing Simulation Using Jira](project1ticketingsys.md)
 - [Cannot Access Websites – DNS Error](project2dnserror.md)
+  
 
 
 
