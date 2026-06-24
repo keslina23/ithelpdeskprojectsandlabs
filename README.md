@@ -28,7 +28,7 @@
 
 ### 🌐 Networking Projects
 - DNS Troubleshooting Lab
-- Home Network Setup
+
 
 ### 🧪 Active Directory Lab
 - Domain Controller Setup (Windows Server 2022)
