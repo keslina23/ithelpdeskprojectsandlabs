@@ -11,6 +11,13 @@ In Project 4, I demonstrate common Active Directory administrative tasks, includ
 <img width="437" height="370" alt="active directory 4" src="https://github.com/user-attachments/assets/8af1f31e-807f-4add-a073-e60342b6d236" />
 <img width="434" height="392" alt="active directory 5" src="https://github.com/user-attachments/assets/c421a62f-f2a7-4399-8ff5-cdb9b4c496fc" />
 <img width="434" height="381" alt="active directory 6" src="https://github.com/user-attachments/assets/57b920b0-971b-464c-94b4-1635cb098143" />
+<img width="638" height="440" alt="active directory guest 7" src="https://github.com/user-attachments/assets/62279da8-87bb-4812-b60c-8d40d3aeeb67" />
+
+## Active Directory - Password Reset
+<img width="631" height="443" alt="active directory guest 8" src="https://github.com/user-attachments/assets/e024e272-b46e-455f-8379-dd385ac3f194" />
+
+
+
 
 
 
