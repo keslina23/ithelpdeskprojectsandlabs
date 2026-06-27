@@ -7,5 +7,12 @@ In Project 4, I demonstrate common Active Directory administrative tasks, includ
 
 ## Active Directory - Create a new user
 <img width="628" height="566" alt="active directory 2" src="https://github.com/user-attachments/assets/dbb199aa-a5e5-434b-9bce-400ee05a2b3a" />
+<img width="429" height="374" alt="active directory 3" src="https://github.com/user-attachments/assets/ed2e04f0-15a2-45d8-9b82-2c246358ac00" />
+<img width="437" height="370" alt="active directory 4" src="https://github.com/user-attachments/assets/8af1f31e-807f-4add-a073-e60342b6d236" />
+<img width="434" height="392" alt="active directory 5" src="https://github.com/user-attachments/assets/c421a62f-f2a7-4399-8ff5-cdb9b4c496fc" />
+<img width="434" height="381" alt="active directory 6" src="https://github.com/user-attachments/assets/57b920b0-971b-464c-94b4-1635cb098143" />
+
+
+
 
 
