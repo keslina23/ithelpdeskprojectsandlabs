@@ -16,6 +16,10 @@ In Project 4, I demonstrate common Active Directory administrative tasks, includ
 ## Active Directory - Password Reset
 <img width="631" height="443" alt="active directory guest 8" src="https://github.com/user-attachments/assets/e024e272-b46e-455f-8379-dd385ac3f194" />
 
+## User Marc Password Expiration Check on Command Prompt 
+I checked the user Marc information on Command Prompt from the domain in Active Directory. The user Marc password by the time this screenshot was taken on 7/14/2026 is expected to expire by 7/15/2026. The password was initially set on 4/16/26 and will require the user to create their password after login.
+<img width="1310" height="731" alt="user marc password expiring active directory command prompt" src="https://github.com/user-attachments/assets/7a0c7aa0-9805-4d08-b026-f80f4fcc95e4" />
+
 
 
 
